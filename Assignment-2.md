@@ -1,6 +1,6 @@
-LAB ASSIGNMENT 2
+/*LAB ASSIGNMENT 2*/
 
-Objective:
+/*Objective:*/
 
 The main aim of this tutorial is to create a web application to find directions between two Geo-locations  and its respective weather details using Google API and Weather Online API.
 
