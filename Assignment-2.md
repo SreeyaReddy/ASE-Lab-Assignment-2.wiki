@@ -45,3 +45,13 @@ Auto-Completion:
 Weather and Directions:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/Directions.PNG)
+
+--- Create a web application with at least 3 pages.
+
+Login: Create 2 buttons login, register.On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page.
+
+Register: Should have a form to take basic information from the user.
+
+Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
+
+In the welcome page of the web application the user can either Login/Register.Once the user clicks on login button the page is redirected to below login page, where the user can enter username and password to sign in.If the user has not entered username and password then validation will be thrown to user to enter all the mandatory fields.If the user is not yet registered then user has to click Register button in Welcome page, then the user will be redirected to registration page.If the user has not entered all the details in registration page then validation will be thrown to user to enter all the mandatory fields.Once the user fills all the valid details and clicks on SignUp! then the user is redirected to login page.Once the user click Sign In button in login page after filling valid username and password, he will be redirected to below home page. Here the user can enter source and destination points to fetch weather and direction.The starting and ending location fields will be autocompleted.Finally the user can click on Retrieve Direction & Weather button after selecting both starting and destination points then the direction between 2 locations will be displayed on google maps.
