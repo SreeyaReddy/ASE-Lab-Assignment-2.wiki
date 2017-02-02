@@ -18,6 +18,14 @@ Login Failure:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/LoginFailure.PNG)
 
-Login Details:
+Login Details and Successful Login:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/LoginDetails.PNG)
+
+3.Registration Page: This is the wireframe for Registration Page where new user can register with respective details.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/Registration.PNG)
+
+Registration Failure:
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/RegistrationFailure.PNG)
