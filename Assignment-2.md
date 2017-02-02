@@ -1,0 +1,12 @@
+LAB ASSIGNMENT 2
+
+Objective:
+
+The main aim of this tutorial is to create a web application to find directions between two Geo-locations  and its respective weather details using Google API and Weather Online API.
+
+1. Creating Wireframes for Login,Register,Home Pages!
+
+Welcome Page : This is the wireframe for welcome page from where user can either Login/Register.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/index.PNG)
+
