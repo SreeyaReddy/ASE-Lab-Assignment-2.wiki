@@ -29,3 +29,7 @@ Login Details and Successful Login:
 Registration Failure:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/RegistrationFailure.PNG)
+
+Registration Details and Signing Up:
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/RegistrationDetails.PNG)
