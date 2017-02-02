@@ -33,3 +33,11 @@ Registration Failure:
 Registration Details and Signing Up:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/RegistrationDetails.PNG)
+
+Home Page: This is the wireframe for Home page where user can get directions and weather for source & destination points.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/Weather%20%26%20Directions.PNG)
+
+Auto-Completion:
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/AutoComplete.PNG)
