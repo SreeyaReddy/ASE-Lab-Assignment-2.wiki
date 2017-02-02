@@ -10,3 +10,6 @@ Welcome Page : This is the wireframe for welcome page from where user can either
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/index.PNG)
 
+2.Login Page: This is the wireframe for Login page where user enters username and password and clicks Sign In button else clicks Registration button to register.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/login.PNG)
