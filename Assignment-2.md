@@ -41,3 +41,7 @@ Home Page: This is the wireframe for Home page where user can get directions and
 Auto-Completion:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/AutoComplete.PNG)
+
+Weather and Directions:
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/Directions.PNG)
