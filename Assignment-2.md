@@ -17,3 +17,7 @@ Welcome Page : This is the wireframe for welcome page from where user can either
 Login Failure:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/LoginFailure.PNG)
+
+Login Details:
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-2/master/Documentation/Screenshots/LoginDetails.PNG)
